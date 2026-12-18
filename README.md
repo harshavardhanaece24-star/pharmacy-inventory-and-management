@@ -1,2 +1,1 @@
-# Harshavardhana
-pharmacy inventory and managenent
+# pharmacy inventory and managenent
